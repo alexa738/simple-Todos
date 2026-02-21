@@ -1,0 +1,39 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input {
+  padding: 8px;
+  width: 70%;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+li {
+  margin: 10px 0;
+  list-style: none;
+}
+
+.edit-btn {
+  background: orange;
+  margin-left: 5px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  margin-left: 5px;
+}
